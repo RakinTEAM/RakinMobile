@@ -1,0 +1,58 @@
+name: Build RAKINMOBILE.apk
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle 8.11.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Build Debug APK
+        run: gradle assembleDebug --stacktrace --no-daemon
+
+      - name: Rename APK to RAKINMOBILE.apk
+        run: |
+          mkdir -p dist-apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist-apk/RAKINMOBILE.apk
+          ls -lh dist-apk/RAKINMOBILE.apk
+
+      - name: Publish direct APK download via GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="rakinmobile-build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" dist-apk/RAKINMOBILE.apk \
+            --title "RAKINMOBILE v1.0.0 (Build #${GITHUB_RUN_NUMBER})" \
+            --notes "Direct installable Android APK for RAKINMOBILE (com.rakin.rakinmobile), made by RAKIN. Download RAKINMOBILE.apk directly below and install on your OPPO phone." \
+            --latest
+          echo "### Direct Download Link" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Download RAKINMOBILE.apk](https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/RAKINMOBILE.apk)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload RAKINMOBILE.apk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RAKINMOBILE-apk
+          path: dist-apk/RAKINMOBILE.apk
+          if-no-files-found: error

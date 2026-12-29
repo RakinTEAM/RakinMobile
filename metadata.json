@@ -1,0 +1,6 @@
+{
+  "name": "RAKINMOBILE",
+  "description": "Native Kotlin and Jetpack Compose Android application project package (com.rakin.rakinmobile) made by RAKIN, with source explorer, ZIP exporter, and OPPO APK build instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

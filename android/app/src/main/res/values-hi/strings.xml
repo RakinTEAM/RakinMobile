@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAKINMOBILE</string>
+    <string name="made_by">RAKIN द्वारा निर्मित</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_themes">थीम</string>
+    <string name="nav_wallpapers">वॉलपेपर</string>
+    <string name="nav_notifications">सूचनाएं</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+    <string name="nav_files">फ़ाइल जानकारी</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="nav_about">परिचय</string>
+    <string name="menu_open">नेविगेशन मेनू खोलें</string>
+
+    <string name="search_hint">ऐप्स और शॉर्टकट खोजें</string>
+    <string name="section_pinned">पिन किए गए शॉर्टकट</string>
+    <string name="section_workspace">त्वरित अनुभाग</string>
+    <string name="section_apps">सभी ऐप्स</string>
+    <string name="empty_search">कोई ऐप या शॉर्टकट नहीं मिला।</string>
+    <string name="pin_tip">होम पर पिन करने के लिए किसी भी ऐप को देर तक दबाएं।</string>
+    <string name="app_launch_error">%1$s को खोला नहीं जा सका।</string>
+
+    <string name="notif_channel_name">RAKINMOBILE अपडेट्स</string>
+    <string name="notif_channel_desc">RAKINMOBILE से स्थानीय अलर्ट और सूचनाएं</string>
+    <string name="notif_send_test">टेस्ट सूचना भेजें</string>
+    <string name="notif_mark_all">सभी पढ़े हुए चिह्नित करें</string>
+    <string name="notif_clear_all">इतिहास साफ़ करें</string>
+    <string name="notif_permission_needed">Android 13 या उससे ऊपर सूचना अनुमति आवश्यक है।</string>
+    <string name="notif_grant_permission">सूचनाओं की अनुमति दें</string>
+    <string name="notif_empty">अभी कोई सूचना नहीं है।</string>
+
+    <string name="profile_save">प्रोफ़ाइल सहेजें</string>
+    <string name="profile_saved">प्रोफ़ाइल सहेजी गई।</string>
+    <string name="profile_name_label">नाम</string>
+    <string name="profile_role_label">भूमिका या टैगलाइन</string>
+    <string name="profile_bio_label">परिचय</string>
+
+    <string name="settings_display">डिस्प्ले</string>
+    <string name="settings_appearance">रंग और थीम</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_notifications">सूचनाएं</string>
+    <string name="settings_app_info">ऐप और संस्करण जानकारी</string>
+    <string name="settings_clear_cache">ऐप कैश साफ़ करें</string>
+    <string name="settings_reset">डिफ़ॉल्ट रीसेट करें</string>
+    <string name="settings_open_system">Android ऐप जानकारी खोलें</string>
+
+    <string name="wallpaper_pick_gallery">गैलरी से फ़ोटो चुनें</string>
+    <string name="wallpaper_dim_label">वॉलपेपर डिम</string>
+    <string name="wallpaper_applied">वॉलपेपर लागू किया गया।</string>
+
+    <string name="files_storage">डिवाइस स्टोरेज</string>
+    <string name="files_memory">डिवाइस मेमोरी (RAM)</string>
+    <string name="files_app_package">ऐप पैकेज और कैश</string>
+    <string name="files_device">डिवाइस विवरण</string>
+    <string name="files_refresh">रिफ्रेश करें</string>
+
+    <string name="about_share">डिवाइस रिपोर्ट साझा करें</string>
+    <string name="about_oppo_title">OPPO और ColorOS के लिए अनुकूलित</string>
+</resources>

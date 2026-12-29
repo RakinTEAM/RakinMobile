@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rakin_brand_primary">#0A6847</color>
+    <color name="rakin_brand_surface">#0F172A</color>
+    <color name="rakin_splash_light">#F6F8F7</color>
+    <color name="rakin_splash_dark">#0D1214</color>
+    <color name="rakin_icon_bg_top">#0D261E</color>
+    <color name="rakin_icon_bg_bottom">#081410</color>
+</resources>
